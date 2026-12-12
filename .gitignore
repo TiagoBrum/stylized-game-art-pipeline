@@ -1,0 +1,21 @@
+# Sistema e editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Caches e artefatos
+.cache/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+
+# Segredos e configura??es locais
+.env
+.env.*
+!.env.example
